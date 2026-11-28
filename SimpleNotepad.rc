@@ -1,0 +1,36 @@
+// SimpleNotepad Windows resources: app icon, DPI/visual-style manifest, and version data.
+#include <windows.h>
+
+#define IDI_APP_ICON 101
+IDI_APP_ICON ICON "Icons\\SimpleNotepad.ico"
+1 24 "SimpleNotepad.manifest"
+
+1 VERSIONINFO
+FILEVERSION     1,1,0,0
+PRODUCTVERSION   1,1,0,0
+FILEFLAGSMASK    0x3fL
+FILEFLAGS        0x0L
+FILEOS           VOS_NT_WINDOWS32
+FILETYPE         VFT_APP
+FILESUBTYPE      VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName",      "David"
+            VALUE "FileDescription",  "SimpleNotepad text editor"
+            VALUE "FileVersion",      "1.1.0.0"
+            VALUE "InternalName",     "SimpleNotepad"
+            VALUE "LegalCopyright",   "Copyright (C) 2026 David. MIT License."
+            VALUE "OriginalFilename", "SimpleNotepad.exe"
+            VALUE "ProductName",      "SimpleNotepad"
+            VALUE "ProductVersion",   "1.1.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+

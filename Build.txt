@@ -1,0 +1,19 @@
+SimpleNotepad
+
+A native Windows text editor written in C++ with Scintilla and Lexilla. This repository contains the application source, Windows resources, icons, and architecture-matched runtime dependencies.
+
+Compile manually
+
+Choose a Windows C++ toolchain for the target architecture and compile SimpleNotepad.cpp as C++20. Compile SimpleNotepad.rc with the matching resource compiler and link its output into the executable. The resource file embeds Icons/SimpleNotepad.ico, SimpleNotepad.manifest`, and version information.
+
+For MinGW-w64, the application uses the Windows libraries comdlg32, gdi32, user32, advapi32, shell32, ole32, uuid, and winmm`. Use the compiler and resource tools for the same target architecture.
+
+Runtime files
+
+Keep the matching Scintilla.dll and lexilla.dll from dlls/x64, dlls/x86, or dlls/arm64` beside the executable. The x86 and x64 folders also contain their matching MinGW runtime DLLs. Do not mix files between architectures.
+
+License
+
+SimpleNotepad is licensed under the MIT License (see LICENSE`).
+
+Scintilla and Lexilla by Neil Hodgson are included as DLLs under their own license, see dlls/License-Scintilla-Lexilla.txt`.
