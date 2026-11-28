@@ -103,3 +103,7 @@ Rather than overwhelming the user with unnecessary features and complicated inte
 See [LICENSE](LICENSE) for license information.
 
 ---
+## Linux & macOS
+
+- **Linux:** My laptop only has a 128 GB SSD, so I don't have enough space to dual-boot Linux and build/test a Linux version. Feel free to grab the source code and port it for Linux!
+- **macOS:** I've never owned or used a Mac, so I can't build or test a macOS version myself. Mac users are totally welcome to take the source code and make a macOS build from it.
