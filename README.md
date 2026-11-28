@@ -9,6 +9,10 @@ Focused on simplicity, performance, and a clean interface, SimpleNotepad provide
 ---
 
 ## Screenshots
+<img width="1920" height="1027" alt="Screenshot 2026-11-28 054402" src="https://github.com/user-attachments/assets/daff6c02-eadf-4c18-a421-5741a8473e33" />
+<img width="1920" height="1032" alt="Screenshot 2026-11-28 054513" src="https://github.com/user-attachments/assets/57726cf4-cead-4578-a1b7-ea822e73be10" />
+<img width="1920" height="1026" alt="Screenshot 2026-11-28 054659" src="https://github.com/user-attachments/assets/d357a6a4-51b9-4ca6-81d3-f90f389125eb" />
+<img width="1920" height="1030" alt="Screenshot 2026-11-28 054755" src="https://github.com/user-attachments/assets/5d4280bd-5d70-4861-8d6b-87e7e36e9906" />
 
 
 ---
